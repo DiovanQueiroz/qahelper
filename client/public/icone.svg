@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Bozó">
+  <rect width="512" height="512" rx="112" fill="#0f2419" />
+  <g transform="rotate(-12 256 256)">
+    <rect x="96" y="128" width="200" height="200" rx="40" fill="#f7f3e8" />
+    <circle cx="152" cy="184" r="20" fill="#0f2419" />
+    <circle cx="240" cy="272" r="20" fill="#0f2419" />
+    <circle cx="196" cy="228" r="20" fill="#0f2419" />
+  </g>
+  <g transform="rotate(14 256 256)">
+    <rect x="232" y="216" width="176" height="176" rx="36" fill="#e8b53a" />
+    <circle cx="278" cy="262" r="18" fill="#0f2419" />
+    <circle cx="362" cy="262" r="18" fill="#0f2419" />
+    <circle cx="278" cy="346" r="18" fill="#0f2419" />
+    <circle cx="362" cy="346" r="18" fill="#0f2419" />
+  </g>
+</svg>
